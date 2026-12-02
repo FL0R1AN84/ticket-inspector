@@ -24,7 +24,7 @@
     "@capacitor/keyboard": "6.0.4",
     "@capacitor/status-bar": "6.0.3",
     "@ionic/vue": "8.8.21",
-    "@ionic/vue-router": "8.8.13",
+    "@ionic/vue-router": "8.8.21",
     "@vueuse/core": "14.3.0",
     "axios": "1.18.1",
     "date-fns": "4.4.0",
