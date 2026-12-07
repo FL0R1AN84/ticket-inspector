@@ -48,7 +48,7 @@
     "jsdom": "31.0.1",
     "prettier": "3.10.2",
     "terser": "5.51.4",
-    "typescript": "5.9.3",
+    "typescript": "7.0.2",
     "vite": "5.4.21",
     "vitest": "4.1.12",
     "vue-tsc": "3.4.1"
