@@ -42,7 +42,7 @@
     "@vue/test-utils": "2.6.0",
     "cypress": "16.6.0",
     "eslint": "8.57.1",
-    "eslint-config-prettier": "10.1.9",
+    "eslint-config-prettier": "10.2.0",
     "eslint-plugin-prettier": "5.5.7",
     "eslint-plugin-vue": "9.33.0",
     "jsdom": "31.0.1",
